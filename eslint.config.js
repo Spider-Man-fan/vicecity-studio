@@ -4,7 +4,7 @@ import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
-export default defineConfig([
+export default defineConfig(["venv"
   globalIgnores(['dist']),
   {
     files: ['**/*.{js,jsx}'],
@@ -19,3 +19,4 @@ export default defineConfig([
     },
   },
 ])
+func "=" run.sh/dir
